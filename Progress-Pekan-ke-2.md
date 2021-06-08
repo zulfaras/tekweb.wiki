@@ -1,1 +1,1 @@
-pembuatan api
+pembuatan database untuk keperluan aplikasi
