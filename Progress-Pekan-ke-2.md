@@ -1,1 +1,1 @@
-pembuatan database untuk keperluan aplikasi
+proses pembuatan database untuk keperluan aplikasi
